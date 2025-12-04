@@ -1,0 +1,116 @@
+.container {
+  padding: 1.5rem;
+  background: #fafafa;
+}
+
+.title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.tab {
+  padding: 0.6rem 1.2rem;
+  margin: 0 0.3rem;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.activeTab {
+  background: #007bff;
+  color: white;
+}
+
+.section {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form, .assignForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.form input, .assignForm input,
+.form textarea, .assignForm select {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.saveBtn {
+  background: #28a745;
+  color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.table th, .table td {
+  padding: 0.7rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.editBtn {
+  background: #ffc107;
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.deleteBtn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.addBtn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.deductBtn {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.lowStock {
+  background-color: #ffe6e6;
+}

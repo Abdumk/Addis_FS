@@ -1,0 +1,114 @@
+/* Desktop + Mobile shared */
+.header {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-family: 'Inter', sans-serif;
+    margin: -7px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.appInfo { display: flex; align-items: center; }
+
+.appTitle {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ecf0f1;
+    text-decoration: none;
+}
+
+.appTitle:hover { color: #3498db; }
+
+.userInfoDesktop {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.notificationIcon {
+    position: relative;
+    font-size: 1.5rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+.notificationIcon:hover {
+    transform: scale(1.1);
+}
+
+.notificationBadge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #ff4d4f;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 10px;
+    min-width: 18px;
+    text-align: center;
+    animation: pulse 2s infinite;
+    box-shadow: 0 2px 4px rgba(255, 77, 79, 0.4);
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+.welcomeText { font-size: 1rem; color: #bdc3c7; }
+
+.logoutButton, .link {
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    border: none;
+    text-decoration: none;
+    text-align: center;
+}
+
+.logoutButton {
+    background-color: #e74c3c;
+    color: white;
+}
+.logoutButton:hover { background-color: #c0392b; }
+
+.link {
+    background-color: #f6a206;
+    color: white;
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: #ecf0f1;
+    cursor: pointer;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .header { flex-direction: row; justify-content: space-between; padding: 1rem; }
+
+    /* Hide user info in mobile header */
+    .userInfoDesktop { display: none; }
+
+    .hamburger { display: block; }
+}
